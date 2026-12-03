@@ -351,6 +351,7 @@
 | [0144-binary-tree-preorder-traversal](https://github.com/drashti-a10/LeetQuestion/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
 | [0145-binary-tree-postorder-traversal](https://github.com/drashti-a10/LeetQuestion/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
 | [0200-number-of-islands](https://github.com/drashti-a10/LeetQuestion/tree/main/0200-number-of-islands/) | Medium |
+| [0207-course-schedule](https://github.com/drashti-a10/LeetQuestion/tree/main/0207-course-schedule/) | Medium |
 | [0226-invert-binary-tree](https://github.com/drashti-a10/LeetQuestion/tree/main/0226-invert-binary-tree/) | Easy |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/drashti-a10/LeetQuestion/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
 | [0543-diameter-of-binary-tree](https://github.com/drashti-a10/LeetQuestion/tree/main/0543-diameter-of-binary-tree/) | Easy |
@@ -381,6 +382,7 @@
 | [0111-minimum-depth-of-binary-tree](https://github.com/drashti-a10/LeetQuestion/tree/main/0111-minimum-depth-of-binary-tree/) | Easy |
 | [0112-path-sum](https://github.com/drashti-a10/LeetQuestion/tree/main/0112-path-sum/) | Easy |
 | [0200-number-of-islands](https://github.com/drashti-a10/LeetQuestion/tree/main/0200-number-of-islands/) | Medium |
+| [0207-course-schedule](https://github.com/drashti-a10/LeetQuestion/tree/main/0207-course-schedule/) | Medium |
 | [0226-invert-binary-tree](https://github.com/drashti-a10/LeetQuestion/tree/main/0226-invert-binary-tree/) | Easy |
 | [0994-rotting-oranges](https://github.com/drashti-a10/LeetQuestion/tree/main/0994-rotting-oranges/) | Medium |
 | [2596-check-knight-tour-configuration](https://github.com/drashti-a10/LeetQuestion/tree/main/2596-check-knight-tour-configuration/) | Medium |
@@ -429,4 +431,16 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0037-sudoku-solver](https://github.com/drashti-a10/LeetQuestion/tree/main/0037-sudoku-solver/) | Hard |
+## Graph Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0207-course-schedule](https://github.com/drashti-a10/LeetQuestion/tree/main/0207-course-schedule/) | Medium |
+## Topological Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0207-course-schedule](https://github.com/drashti-a10/LeetQuestion/tree/main/0207-course-schedule/) | Medium |
+## Directed Acyclic Graph
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0207-course-schedule](https://github.com/drashti-a10/LeetQuestion/tree/main/0207-course-schedule/) | Medium |
 <!---LeetCode Topics End-->
