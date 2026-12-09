@@ -261,6 +261,7 @@
 | ------- | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/drashti-a10/LeetQuestion/tree/main/0128-longest-consecutive-sequence/) | Medium |
 | [0200-number-of-islands](https://github.com/drashti-a10/LeetQuestion/tree/main/0200-number-of-islands/) | Medium |
+| [0547-number-of-provinces](https://github.com/drashti-a10/LeetQuestion/tree/main/0547-number-of-provinces/) | Medium |
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -358,6 +359,7 @@
 | [0226-invert-binary-tree](https://github.com/drashti-a10/LeetQuestion/tree/main/0226-invert-binary-tree/) | Easy |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/drashti-a10/LeetQuestion/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
 | [0543-diameter-of-binary-tree](https://github.com/drashti-a10/LeetQuestion/tree/main/0543-diameter-of-binary-tree/) | Easy |
+| [0547-number-of-provinces](https://github.com/drashti-a10/LeetQuestion/tree/main/0547-number-of-provinces/) | Medium |
 | [0733-flood-fill](https://github.com/drashti-a10/LeetQuestion/tree/main/0733-flood-fill/) | Easy |
 | [2596-check-knight-tour-configuration](https://github.com/drashti-a10/LeetQuestion/tree/main/2596-check-knight-tour-configuration/) | Medium |
 ## Binary Tree
@@ -389,6 +391,7 @@
 | [0207-course-schedule](https://github.com/drashti-a10/LeetQuestion/tree/main/0207-course-schedule/) | Medium |
 | [0210-course-schedule-ii](https://github.com/drashti-a10/LeetQuestion/tree/main/0210-course-schedule-ii/) | Medium |
 | [0226-invert-binary-tree](https://github.com/drashti-a10/LeetQuestion/tree/main/0226-invert-binary-tree/) | Easy |
+| [0547-number-of-provinces](https://github.com/drashti-a10/LeetQuestion/tree/main/0547-number-of-provinces/) | Medium |
 | [0733-flood-fill](https://github.com/drashti-a10/LeetQuestion/tree/main/0733-flood-fill/) | Easy |
 | [0994-rotting-oranges](https://github.com/drashti-a10/LeetQuestion/tree/main/0994-rotting-oranges/) | Medium |
 | [2596-check-knight-tour-configuration](https://github.com/drashti-a10/LeetQuestion/tree/main/2596-check-knight-tour-configuration/) | Medium |
@@ -442,6 +445,7 @@
 | ------- | ------- |
 | [0207-course-schedule](https://github.com/drashti-a10/LeetQuestion/tree/main/0207-course-schedule/) | Medium |
 | [0210-course-schedule-ii](https://github.com/drashti-a10/LeetQuestion/tree/main/0210-course-schedule-ii/) | Medium |
+| [0547-number-of-provinces](https://github.com/drashti-a10/LeetQuestion/tree/main/0547-number-of-provinces/) | Medium |
 ## Topological Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
