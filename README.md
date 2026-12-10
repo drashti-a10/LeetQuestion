@@ -204,6 +204,7 @@
 | [0152-maximum-product-subarray](https://github.com/drashti-a10/LeetQuestion/tree/main/0152-maximum-product-subarray/) | Medium |
 | [0435-non-overlapping-intervals](https://github.com/drashti-a10/LeetQuestion/tree/main/0435-non-overlapping-intervals/) | Medium |
 | [0647-palindromic-substrings](https://github.com/drashti-a10/LeetQuestion/tree/main/0647-palindromic-substrings/) | Medium |
+| [0787-cheapest-flights-within-k-stops](https://github.com/drashti-a10/LeetQuestion/tree/main/0787-cheapest-flights-within-k-stops/) | Medium |
 | [0907-sum-of-subarray-minimums](https://github.com/drashti-a10/LeetQuestion/tree/main/0907-sum-of-subarray-minimums/) | Medium |
 ## Sorting
 | Problem Name | Difficulty |
@@ -291,6 +292,7 @@
 | ------- | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/drashti-a10/LeetQuestion/tree/main/0023-merge-k-sorted-lists/) | Hard |
 | [0347-top-k-frequent-elements](https://github.com/drashti-a10/LeetQuestion/tree/main/0347-top-k-frequent-elements/) | Medium |
+| [0787-cheapest-flights-within-k-stops](https://github.com/drashti-a10/LeetQuestion/tree/main/0787-cheapest-flights-within-k-stops/) | Medium |
 ## Merge Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -363,6 +365,7 @@
 | [0543-diameter-of-binary-tree](https://github.com/drashti-a10/LeetQuestion/tree/main/0543-diameter-of-binary-tree/) | Easy |
 | [0547-number-of-provinces](https://github.com/drashti-a10/LeetQuestion/tree/main/0547-number-of-provinces/) | Medium |
 | [0733-flood-fill](https://github.com/drashti-a10/LeetQuestion/tree/main/0733-flood-fill/) | Easy |
+| [0787-cheapest-flights-within-k-stops](https://github.com/drashti-a10/LeetQuestion/tree/main/0787-cheapest-flights-within-k-stops/) | Medium |
 | [2596-check-knight-tour-configuration](https://github.com/drashti-a10/LeetQuestion/tree/main/2596-check-knight-tour-configuration/) | Medium |
 ## Binary Tree
 | Problem Name | Difficulty |
@@ -395,6 +398,7 @@
 | [0226-invert-binary-tree](https://github.com/drashti-a10/LeetQuestion/tree/main/0226-invert-binary-tree/) | Easy |
 | [0547-number-of-provinces](https://github.com/drashti-a10/LeetQuestion/tree/main/0547-number-of-provinces/) | Medium |
 | [0733-flood-fill](https://github.com/drashti-a10/LeetQuestion/tree/main/0733-flood-fill/) | Easy |
+| [0787-cheapest-flights-within-k-stops](https://github.com/drashti-a10/LeetQuestion/tree/main/0787-cheapest-flights-within-k-stops/) | Medium |
 | [0994-rotting-oranges](https://github.com/drashti-a10/LeetQuestion/tree/main/0994-rotting-oranges/) | Medium |
 | [2596-check-knight-tour-configuration](https://github.com/drashti-a10/LeetQuestion/tree/main/2596-check-knight-tour-configuration/) | Medium |
 ## DP on Trees
@@ -448,6 +452,7 @@
 | [0207-course-schedule](https://github.com/drashti-a10/LeetQuestion/tree/main/0207-course-schedule/) | Medium |
 | [0210-course-schedule-ii](https://github.com/drashti-a10/LeetQuestion/tree/main/0210-course-schedule-ii/) | Medium |
 | [0547-number-of-provinces](https://github.com/drashti-a10/LeetQuestion/tree/main/0547-number-of-provinces/) | Medium |
+| [0787-cheapest-flights-within-k-stops](https://github.com/drashti-a10/LeetQuestion/tree/main/0787-cheapest-flights-within-k-stops/) | Medium |
 | [1584-min-cost-to-connect-all-points](https://github.com/drashti-a10/LeetQuestion/tree/main/1584-min-cost-to-connect-all-points/) | Medium |
 ## Topological Sort
 | Problem Name | Difficulty |
@@ -474,4 +479,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1584-min-cost-to-connect-all-points](https://github.com/drashti-a10/LeetQuestion/tree/main/1584-min-cost-to-connect-all-points/) | Medium |
+## Shortest Path
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0787-cheapest-flights-within-k-stops](https://github.com/drashti-a10/LeetQuestion/tree/main/0787-cheapest-flights-within-k-stops/) | Medium |
 <!---LeetCode Topics End-->
