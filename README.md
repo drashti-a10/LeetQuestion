@@ -58,6 +58,7 @@
 | [0986-interval-list-intersections](https://github.com/drashti-a10/LeetQuestion/tree/main/0986-interval-list-intersections/) | Medium |
 | [0994-rotting-oranges](https://github.com/drashti-a10/LeetQuestion/tree/main/0994-rotting-oranges/) | Medium |
 | [1004-max-consecutive-ones-iii](https://github.com/drashti-a10/LeetQuestion/tree/main/1004-max-consecutive-ones-iii/) | Medium |
+| [1584-min-cost-to-connect-all-points](https://github.com/drashti-a10/LeetQuestion/tree/main/1584-min-cost-to-connect-all-points/) | Medium |
 | [2596-check-knight-tour-configuration](https://github.com/drashti-a10/LeetQuestion/tree/main/2596-check-knight-tour-configuration/) | Medium |
 ## Two Pointers
 | Problem Name | Difficulty |
@@ -262,6 +263,7 @@
 | [0128-longest-consecutive-sequence](https://github.com/drashti-a10/LeetQuestion/tree/main/0128-longest-consecutive-sequence/) | Medium |
 | [0200-number-of-islands](https://github.com/drashti-a10/LeetQuestion/tree/main/0200-number-of-islands/) | Medium |
 | [0547-number-of-provinces](https://github.com/drashti-a10/LeetQuestion/tree/main/0547-number-of-provinces/) | Medium |
+| [1584-min-cost-to-connect-all-points](https://github.com/drashti-a10/LeetQuestion/tree/main/1584-min-cost-to-connect-all-points/) | Medium |
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -446,6 +448,7 @@
 | [0207-course-schedule](https://github.com/drashti-a10/LeetQuestion/tree/main/0207-course-schedule/) | Medium |
 | [0210-course-schedule-ii](https://github.com/drashti-a10/LeetQuestion/tree/main/0210-course-schedule-ii/) | Medium |
 | [0547-number-of-provinces](https://github.com/drashti-a10/LeetQuestion/tree/main/0547-number-of-provinces/) | Medium |
+| [1584-min-cost-to-connect-all-points](https://github.com/drashti-a10/LeetQuestion/tree/main/1584-min-cost-to-connect-all-points/) | Medium |
 ## Topological Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -455,4 +458,20 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0207-course-schedule](https://github.com/drashti-a10/LeetQuestion/tree/main/0207-course-schedule/) | Medium |
+## Minimum Spanning Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1584-min-cost-to-connect-all-points](https://github.com/drashti-a10/LeetQuestion/tree/main/1584-min-cost-to-connect-all-points/) | Medium |
+## Prim's Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1584-min-cost-to-connect-all-points](https://github.com/drashti-a10/LeetQuestion/tree/main/1584-min-cost-to-connect-all-points/) | Medium |
+## Kruskal's Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1584-min-cost-to-connect-all-points](https://github.com/drashti-a10/LeetQuestion/tree/main/1584-min-cost-to-connect-all-points/) | Medium |
+## Borůvka's Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1584-min-cost-to-connect-all-points](https://github.com/drashti-a10/LeetQuestion/tree/main/1584-min-cost-to-connect-all-points/) | Medium |
 <!---LeetCode Topics End-->
